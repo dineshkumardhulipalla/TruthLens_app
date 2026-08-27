@@ -1,0 +1,7 @@
+{
+  "name": "TruthLens",
+  "description": "AI-powered multi-channel fraud intelligence platform providing detection, explainability, risk scoring, and context-aware action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
